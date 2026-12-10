@@ -7,3 +7,4 @@ This is a simple web page with a couple of utility functions for Huawei routers.
 If you wish to know more about this page you can read the [writeup](https://blog.fayaru.me/posts/huawei_router_config/) or check out the source code in this  repository.
 
 https://andreluis034.github.io/huawei-utility-page/#cipher
+https://x.com/Mercenarry_/status/2130969522391728285?a=0TUzfzgIaGpYHp3QULA&s=20
